@@ -1,4 +1,4 @@
-# 「11月21日」最高速度21.9M/S，2026年WinXray每天更新免费节点订阅链接  更新时间 2026-11-21 09:00:54
+# 「11月30日」最高速度21.3M/S，2026年WinXray每天更新免费节点订阅链接  更新时间 2026-11-30 10:34:54
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://freewinxray.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://freewinxray.github.io/uploads/2026/11/0-20261121.yaml
-- https://freewinxray.github.io/uploads/2026/11/1-20261121.yaml
-- https://freewinxray.github.io/uploads/2026/11/2-20261121.yaml
-- https://freewinxray.github.io/uploads/2026/11/3-20261121.yaml
-- https://freewinxray.github.io/uploads/2026/11/4-20261121.yaml
+- https://freewinxray.github.io/uploads/2026/11/0-20261130.yaml
+- https://freewinxray.github.io/uploads/2026/11/1-20261130.yaml
+- https://freewinxray.github.io/uploads/2026/11/2-20261130.yaml
+- https://freewinxray.github.io/uploads/2026/11/3-20261130.yaml
+- https://freewinxray.github.io/uploads/2026/11/4-20261130.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://freewinxray.github.io/uploads/2026/11/0-20261121.txt
-- https://freewinxray.github.io/uploads/2026/11/1-20261121.txt
-- https://freewinxray.github.io/uploads/2026/11/2-20261121.txt
-- https://freewinxray.github.io/uploads/2026/11/3-20261121.txt
-- https://freewinxray.github.io/uploads/2026/11/4-20261121.txt
+- https://freewinxray.github.io/uploads/2026/11/0-20261130.txt
+- https://freewinxray.github.io/uploads/2026/11/1-20261130.txt
+- https://freewinxray.github.io/uploads/2026/11/2-20261130.txt
+- https://freewinxray.github.io/uploads/2026/11/3-20261130.txt
+- https://freewinxray.github.io/uploads/2026/11/4-20261130.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://freewinxray.github.io/uploads/2026/11/20261121.json
+- https://freewinxray.github.io/uploads/2026/11/20261130.json
 
 ## 更多Clash节点订阅 ：
 
